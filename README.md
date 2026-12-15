@@ -4,6 +4,7 @@ Static site for the Forecourt AV program: a turnkey offer that lets gas station 
 
 ## Files
 
+- Forecourt AV is part of One Hundred One LLC; the team bios reference Dallas Holdings only as background.
 - `index.html` — single-page site (hero, opportunity, how it works, income layers, platform, commercial model with calculator, roadmap, team, FAQ, contact)
 - `css/styles.css` — styles
 - `js/main.js` — mobile nav and the illustrative revenue calculator
