@@ -83,7 +83,7 @@
       ];
       var body = lines.join('\n');
       document.getElementById('contactSummary').textContent = body;
-      document.getElementById('mailLink').href = 'mailto:team@dallas-holdings.com?subject=' +
+      document.getElementById('mailLink').href = 'mailto:info@onehundredonegroup.com?subject=' +
         encodeURIComponent('Site review request - ' + (f.company.value.trim() || f.name.value.trim())) +
         '&body=' + encodeURIComponent(body);
       document.getElementById('contactDone').hidden = false;
