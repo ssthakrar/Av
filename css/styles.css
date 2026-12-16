@@ -101,9 +101,6 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 
 /* diagram */
 .diagram{margin-top:2.4rem;border:1px solid var(--dark-line);background:var(--dark-2);padding:2rem 1.6rem;max-width:560px}
-.shift-toggle{display:flex;gap:.5rem;justify-content:center;margin-bottom:2rem}
-.shift-btn{font:inherit;font-weight:500;padding:.8rem 1.6rem;background:transparent;color:#f4f3ee;border:1px solid var(--dark-line);cursor:pointer;display:inline-flex;gap:.5rem;align-items:center}
-.shift-btn.is-active{background:var(--lime);color:var(--ink);border-color:var(--lime)}
 .diagram__label{text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#a9ab9f;margin-bottom:1.2rem}
 .diagram__row{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
 .diagram__box{background:#2f3129;color:#f4f3ee;text-align:center;padding:1.1rem .5rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}

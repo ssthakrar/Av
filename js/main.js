@@ -14,21 +14,6 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Day / night shift toggle in the diagram
-  var shiftBtns = document.querySelectorAll('.shift-btn');
-  var shiftItems = document.querySelectorAll('#shiftList li');
-  shiftBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var which = btn.getAttribute('data-shift');
-      shiftBtns.forEach(function (b) {
-        var on = b === btn;
-        b.classList.toggle('is-active', on);
-        b.setAttribute('aria-selected', on ? 'true' : 'false');
-      });
-      shiftItems.forEach(function (li) { li.hidden = li.getAttribute('data-shift') !== which; });
-    });
-  });
-
   // Forms: build a summary the visitor can copy or open in their email client.
   function wireForm(opts) {
     var form = document.getElementById(opts.form);
