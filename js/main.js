@@ -10,7 +10,7 @@
           sessionStorage.setItem('af-sw-reloaded', '1');
           location.reload();
         }
-      });
+      }).catch(function () {});
     }
   } catch (err) {}
 
