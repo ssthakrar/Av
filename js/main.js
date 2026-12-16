@@ -72,6 +72,8 @@
         'Number of sites: ' + (f.sites.value || '-'),
         'Location: ' + (f.location.value.trim() || '-'),
         'Already have: ' + (have.length ? have.join(', ') : '-'),
+        'Funding preference: ' + f.funding.value,
+        'Branding preference: ' + f.branding.value,
         'Notes: ' + (f.message.value.trim() || '-')
       ];
     }
