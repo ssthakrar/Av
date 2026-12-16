@@ -379,3 +379,8 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
   .starting__row{grid-template-columns:1fr}
 }
 @media (max-width:1100px) and (min-width:641px){.checklist-card{top:140px}}
+/* header tagline */
+.nav__tag{display:none;font-size:.8rem;color:var(--ink-2);letter-spacing:.01em;white-space:nowrap;padding-left:1.1rem;margin-left:1.1rem;border-left:1px solid var(--line);line-height:1.2;align-self:center}
+@media (min-width:641px){.nav__tag{display:inline-block}}
+@media (min-width:1101px) and (max-width:1300px){.nav__tag{display:none}}
+@media (min-width:641px) and (max-width:1100px){.nav__inner{justify-content:flex-start}.nav__tag{margin-right:auto}}
