@@ -87,6 +87,7 @@
       return [
         'Fleet capacity request',
         'Fleet type: ' + f.fleettype.value,
+        'Capacity model: ' + f.model.value,
         'Name: ' + f.name.value.trim(),
         'Email: ' + f.email.value.trim(),
         'Company: ' + (f.company.value.trim() || '-'),

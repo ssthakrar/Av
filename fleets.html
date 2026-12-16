@@ -61,7 +61,7 @@
         <h2 class="display-md">One network.<br>One API.<br>One standard.</h2>
         <p class="standfirst standfirst--light">Our own Auto Forecourt sites plus partner gas stations, service stops, truck stops and car washes, all pre-qualified for autonomous operations and bookable through one API.</p>
         <div class="gets">
-          <div><b>No capex</b><span>No depots to build</span></div>
+          <div><b>Capex optional</b><span>Pay per use, or fund dedicated capacity</span></div>
           <div><b>No leases</b><span>Pay per use or by contract</span></div>
           <div><b>Near demand</b><span>Sites where the rides and freight are</span></div>
           <div><b>One API</b><span>One standard at every site</span></div>
@@ -75,9 +75,14 @@
       </div>
       <form class="starting starting--dark" id="fleetForm" novalidate>
         <p class="kicker">Talk to us about capacity</p>
-        <label>Fleet type
-          <select name="fleettype"><option>Robotaxi / ride-hail</option><option>Autonomous trucking</option><option>Autonomous delivery</option><option>EV fleet (with drivers)</option><option>Other</option></select>
-        </label>
+        <div class="starting__row">
+          <label>Fleet type
+            <select name="fleettype"><option>Robotaxi / ride-hail</option><option>Autonomous trucking</option><option>Autonomous delivery</option><option>EV fleet (with drivers)</option><option>Other</option></select>
+          </label>
+          <label>Capacity model
+            <select name="model"><option>Not sure yet</option><option>Pay per use</option><option>Reserved capacity</option><option>Service contract</option><option>Dedicated, fleet-funded capacity</option></select>
+          </label>
+        </div>
         <div class="starting__row">
           <label>Name<input type="text" name="name" required autocomplete="name"></label>
           <label>Email<input type="email" name="email" required autocomplete="email"></label>
@@ -87,7 +92,7 @@
           <label>Vehicles in fleet<input type="number" name="vehicles" min="1" placeholder="50"></label>
         </div>
         <label>Cities or corridors<input type="text" name="location" placeholder="Phoenix, Austin, I-10 Dallas to Houston…"></label>
-        <label>What do you need?<textarea name="message" rows="3" placeholder="Charging power, washes per day, staging bays, timing…"></textarea></label>
+        <label>What do you need?<textarea name="message" rows="3" placeholder="Charging power, washes per day, staging bays, dedicated sections, timing…"></textarea></label>
         <button class="btn btn--lime btn--block" type="submit">Request capacity <span class="arrow">↗</span></button>
         <div class="starting__done" id="fleetDone" hidden>
           <p><b>Thanks. Your request is ready to send.</b> Email the summary to <b>autonomy@auto-forecourt.com</b> and we will come back with available sites.</p>
@@ -187,7 +192,7 @@
           <tr><th></th><th>Your own depot</th><th>Auto Forecourt network</th></tr>
           <tr><td>Land and building</td><td>Find, lease or buy, then fit out</td><td>Already there</td></tr>
           <tr><td>Commitment</td><td>Multi-year lease per city</td><td>Per use, reserved or contracted</td></tr>
-          <tr><td>Capital</td><td>Yours, up front</td><td>Funded by the site, by us, or shared</td></tr>
+          <tr><td>Capital</td><td>Yours, up front, every city</td><td>Optional: pay per use, or fund bays, a section or a whole site for your exclusive use</td></tr>
           <tr><td>Staffing</td><td>Hire and train a team per city</td><td>Trained teams already on site</td></tr>
           <tr><td>Time to open a city</td><td>Site search, build and permits</td><td>Pre-qualified sites switched on</td></tr>
           <tr><td>Coverage</td><td>One location per city</td><td>Several sites across a city or corridor</td></tr>
@@ -195,11 +200,12 @@
         </table>
       </div>
       <div>
-        <p class="kicker">Three ways to buy capacity</p>
+        <p class="kicker">Four ways to buy capacity</p>
         <ol class="steps-list steps-list--light">
           <li><span class="num num--ink">01</span><div><h3>Pay per use</h3><p>Book what you need, when you need it. Every session, wash, task and staging hour is metered and invoiced per vehicle.</p></div></li>
           <li><span class="num num--ink">02</span><div><h3>Reserved capacity</h3><p>Bays and service windows held for your fleet at the sites you choose, with a monthly reservation and usage on top.</p></div></li>
           <li><span class="num num--ink">03</span><div><h3>Service contract</h3><p>Guaranteed capacity, service levels and reporting across a city or corridor, on a fixed monthly fee plus usage.</p></div></li>
+          <li><span class="num num--ink">04</span><div><h3>Dedicated capacity</h3><p>Fund bays, a section of a site or a whole site for your exclusive use, with your own layout, equipment and access rules. The site team and the platform run it to your standard, and no other fleet uses it.</p></div></li>
         </ol>
         <div class="pilot">
           <p class="kicker">Start with one site</p>
