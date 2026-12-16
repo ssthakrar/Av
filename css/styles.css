@@ -297,3 +297,19 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .footer__links a:hover{color:var(--lime)}
 .footer__inner{align-items:flex-start}
 .track--dark .tag{color:var(--ink);align-self:flex-start}
+
+/* home additions */
+.layer-strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.layer-strip li a{display:flex;align-items:baseline;gap:.7rem;padding:1.1rem 1rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:1.02rem}
+.layer-strip li a:hover{background:var(--lime)}
+@media (max-width:900px){.layer-strip{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.layer-strip{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.2rem 0 1rem}
+@media (max-width:900px){.stats{grid-template-columns:1fr 1fr}}
+.stats div{border-top:2px solid var(--ink);padding-top:.9rem}
+.stats b{display:block;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:600;letter-spacing:-.04em;line-height:1;margin-bottom:.4rem}
+.stats span{color:var(--ink-2);font-size:.9rem;line-height:1.5}
+.people--inline{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 2rem;margin:1.2rem 0 1.6rem}
+@media (max-width:560px){.people--inline{grid-template-columns:1fr}}
+.faq .link-underline{margin-top:1.6rem}
+.small a{color:var(--ink)}
