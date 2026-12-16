@@ -237,3 +237,41 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .checklist-plain{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.5rem;border-top:1px solid var(--line);padding-top:1rem}
 .checklist-plain li{padding-left:1.2rem;position:relative;font-weight:500;font-size:.95rem}
 .checklist-plain li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--lime);outline:1px solid var(--ink)}
+
+/* day at a site */
+.when{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#cfe12a;margin-left:.6rem;vertical-align:middle}
+.day-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+@media (max-width:900px){.day-grid{grid-template-columns:1fr}}
+.timeline{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--line);color:var(--ink-2);line-height:1.65}
+.timeline .time{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.timeline b{color:var(--ink)}
+.checklist-card{border:1px solid var(--line);background:#fff;padding:1.8rem;position:sticky;top:100px}
+.checklist-card .kicker{margin-bottom:.4rem}
+.plain-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.plain-table td{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.plain-table td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink-2)}
+.plain-table .total td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px solid var(--ink)}
+
+/* role table */
+.role-table{width:100%;border-collapse:collapse;font-size:.93rem}
+.role-table th{text-align:left;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#a9ab9f;padding:.6rem .4rem;border-bottom:1px solid var(--dark-line)}
+.role-table td{padding:.65rem .4rem;border-bottom:1px solid var(--dark-line);color:#c9cabf;vertical-align:middle}
+.role-table td:first-child{color:#f4f3ee}
+.role-table .y{color:var(--lime);font-weight:600;font-size:.85rem}
+.role-table .half{color:#a9ab9f;font-size:.82rem}
+@media (max-width:600px){.role-table{font-size:.82rem}.role-table .y,.role-table .half{font-size:.75rem}}
+
+/* fleet gets */
+.gets{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.6rem 0 .4rem}
+@media (max-width:700px){.gets{grid-template-columns:1fr 1fr}}
+.gets div{border:1px solid var(--dark-line);padding:.9rem .8rem;display:flex;flex-direction:column;gap:.2rem}
+.gets b{color:var(--lime);font-size:1rem}
+.gets span{color:#a9ab9f;font-size:.8rem;line-height:1.4}
+
+/* glossary */
+.glossary{margin:0;border-top:1px solid var(--line)}
+.glossary div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.glossary dt{font-weight:700}
+.glossary dd{margin:0;color:var(--ink-2);line-height:1.65}
+@media (max-width:560px){.glossary div{grid-template-columns:1fr;gap:.2rem}}
