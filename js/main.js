@@ -1,4 +1,19 @@
 (function () {
+  // Remove any service worker or cache left behind by an earlier version of this site.
+  try {
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        var had = regs.length > 0;
+        regs.forEach(function (r) { r.unregister(); });
+        if (window.caches) { caches.keys().then(function (keys) { keys.forEach(function (k) { caches.delete(k); }); }); }
+        if (had && !sessionStorage.getItem('af-sw-reloaded')) {
+          sessionStorage.setItem('af-sw-reloaded', '1');
+          location.reload();
+        }
+      });
+    }
+  } catch (err) {}
+
   // Mobile nav
   var toggle = document.getElementById('navToggle');
   var links = document.getElementById('navLinks');
