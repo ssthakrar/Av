@@ -51,6 +51,7 @@
       var have = Array.prototype.slice.call(form.querySelectorAll('input[name=have]:checked')).map(function (c) { return c.value; });
       return [
         'Site review request',
+        'Interest: ' + f.interest.value,
         'Name: ' + f.name.value.trim(),
         'Email: ' + f.email.value.trim(),
         'Company: ' + (f.company.value.trim() || '-'),
