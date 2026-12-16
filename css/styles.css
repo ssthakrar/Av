@@ -61,14 +61,14 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .nav__toggle{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;gap:5px}
 .nav__toggle span{display:block;height:2px;background:var(--ink)}
 /* tablets and small laptops: logo on one row, page names on a row beneath */
-@media (max-width:1100px) and (min-width:721px){
+@media (max-width:1100px) and (min-width:641px){
   .nav__inner{flex-wrap:wrap;height:auto;padding-top:.9rem}
   .nav__links{flex-basis:100%;margin-left:0;gap:1.5rem;padding:.75rem 0 .9rem;margin-top:.7rem;border-top:1px solid var(--line);overflow-x:auto;-webkit-overflow-scrolling:touch}
   .nav__links a{font-size:.95rem}
   .nav__cta{margin-left:auto}
 }
 /* phones and folded devices: menu button */
-@media (max-width:720px){
+@media (max-width:640px){
   .nav__toggle{display:flex}
   .nav__links{position:absolute;left:0;right:0;top:78px;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1.2rem 1.5rem 1.6rem;gap:1rem;display:none;border-bottom:1px solid var(--line)}
   .nav__links.is-open{display:flex}
@@ -378,4 +378,4 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
   .gets{grid-template-columns:1fr}
   .starting__row{grid-template-columns:1fr}
 }
-@media (max-width:1100px) and (min-width:721px){.checklist-card{top:140px}}
+@media (max-width:1100px) and (min-width:641px){.checklist-card{top:140px}}

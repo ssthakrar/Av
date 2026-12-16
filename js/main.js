@@ -42,7 +42,7 @@
       }
       var body = opts.lines(f).join('\n');
       document.getElementById(opts.summary).textContent = body;
-      document.getElementById(opts.mail).href = 'mailto:info@onehundredonegroup.com?subject=' +
+      document.getElementById(opts.mail).href = 'mailto:autonomy@auto-forecourt.com?subject=' +
         encodeURIComponent(opts.subject + ' - ' + (f.company.value.trim() || f.name.value.trim())) +
         '&body=' + encodeURIComponent(body);
       var done = document.getElementById(opts.done);
