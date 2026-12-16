@@ -69,16 +69,6 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .hero__row{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;margin-bottom:3rem}
 .hero__lead{font-size:clamp(1.15rem,1.8vw,1.5rem);color:var(--ink-2);max-width:40ch;margin:0;line-height:1.5}
 @media (max-width:800px){.hero__row{grid-template-columns:1fr}}
-.scene{margin:0;position:relative;border-radius:4px;overflow:hidden;aspect-ratio:1200/420;background:#1c2230}
-.scene__svg{width:100%;height:100%}
-.scene__caption{position:absolute;top:1rem;right:1.2rem;color:rgba(255,255,255,.7);font-size:.8rem;z-index:2}
-.scene__side{position:absolute;left:1rem;bottom:1rem;writing-mode:vertical-rl;transform:rotate(180deg);color:rgba(255,255,255,.7);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;z-index:2}
-@keyframes lane{from{transform:translateX(0)}to{transform:translateX(-200px)}}
-.scene__lane{animation:lane 2.4s linear infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
-.scene__car{animation:bob 3s ease-in-out infinite}
-.scene__car--2{animation-delay:-1.5s}
-@media (max-width:600px){.scene{aspect-ratio:4/3}}
 
 /* sections */
 .section{position:relative;padding:6rem 0}
@@ -216,7 +206,7 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .footer a{color:#f4f3ee}
 
 /* site types */
-.sites{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:3rem}
+.sites{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:1rem}
 .sites__item{padding:1.8rem 1.6rem 1.8rem 0;border-right:1px solid var(--line)}
 .sites__item:not(:first-child){padding-left:1.6rem}
 .sites__item:last-child{border-right:0}
