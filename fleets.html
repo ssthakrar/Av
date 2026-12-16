@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For fleet operators — Auto Forecourt</title>
+  <meta name="claude:search" content="Fleet operators page of Auto Forecourt: what fleets get, fleet types served, the sites on the network, how a fleet books, arrives, is serviced and settles, and a capacity request form. Cream and black editorial page with lime highlights.">
+  <meta name="description" content="Depot capacity for robotaxi, autonomous trucking, autonomous delivery and EV fleets: charging, cleaning, care and staging on gas stations, service stops, truck stops and car washes, bookable through one API.">
+  <link rel="canonical" href="https://auto-forecourt.com/fleets.html">
+  <meta property="og:title" content="For fleet operators — Auto Forecourt">
+  <meta property="og:description" content="Depot capacity for robotaxi, autonomous trucking, autonomous delivery and EV fleets: charging, cleaning, care and staging on gas stations, service stops, truck stops and car washes, bookable through one API.">
+  <meta property="og:url" content="https://auto-forecourt.com/fleets.html">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23e4f53a'/%3E%3Cpath d='M10 22 22 10M13 10h9v9' stroke='%23141414' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="Auto Forecourt home">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#e4f53a"/><path d="M10 22 22 10M13 10h9v9" stroke="#141414" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand__name">autoforecourt<span>.</span></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="operators.html">Site operators</a>
+      <a href="fleets.html" class="is-active">Fleets</a>
+      <a href="platform.html">Platform &amp; branding</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a class="nav__cta" href="index.html#contact">Let’s talk <span class="arrow">↗</span></a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<section class="pagehead">
+  <div class="wrap">
+    <p class="kicker"><span class="dot"></span>For fleet operators</p>
+    <h1 class="display">Depot capacity<br>where your vehicles <mark>already are</mark>.</h1>
+    <p class="hero__lead">Robotaxi, autonomous trucking, autonomous delivery and EV fleets: charging, cleaning, care and staging on our own sites and partner sites, pre-qualified for autonomous operations and bookable through one API.</p>
+  </div>
+</section>
+
+<section class="section section--dark" id="fleets">
+  <span class="side-label">01 / For fleet operators</span>
+  <div class="wrap">
+    <p class="kicker">Running autonomous cars or trucks?</p>
+    <div class="two-col two-col--top">
+      <div>
+        <h2 class="display-md">One network.<br>One API.<br>One standard.</h2>
+        <p class="standfirst standfirst--light">Our own Auto Forecourt sites plus partner gas stations, service stops, truck stops and car washes, all pre-qualified for autonomous operations and bookable through one API.</p>
+        <div class="gets">
+          <div><b>No capex</b><span>No depots to build</span></div>
+          <div><b>No leases</b><span>Pay per use or by contract</span></div>
+          <div><b>Near demand</b><span>Sites where the rides and freight are</span></div>
+          <div><b>One API</b><span>One standard at every site</span></div>
+        </div>
+        <ul class="fleet-list">
+          <li><b>Robotaxi and ride-hail fleets.</b> Charging, sensor cleaning, interior resets and staging inside the cities you operate in, without building a depot in each one.</li>
+          <li><b>Autonomous trucking.</b> Heavy-duty charging, trailer staging, inspection and cleaning at truck stops along the corridors you run, hub to hub.</li>
+          <li><b>Autonomous delivery and logistics.</b> Overnight service cycles and daytime top-ups near the routes, with every task logged and billed per vehicle.</li>
+          <li><b>One integration.</b> Book bays, open gates, start charging, order a wash and settle the bill through a single API and portal, with the same safety protocol at every site.</li>
+        </ul>
+      </div>
+      <form class="starting starting--dark" id="fleetForm" novalidate>
+        <p class="kicker">Talk to us about capacity</p>
+        <label>Fleet type
+          <select name="fleettype"><option>Robotaxi / ride-hail</option><option>Autonomous trucking</option><option>Autonomous delivery</option><option>EV fleet (with drivers)</option><option>Other</option></select>
+        </label>
+        <div class="starting__row">
+          <label>Name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <div class="starting__row">
+          <label>Company<input type="text" name="company" autocomplete="organization"></label>
+          <label>Vehicles in fleet<input type="number" name="vehicles" min="1" placeholder="50"></label>
+        </div>
+        <label>Cities or corridors<input type="text" name="location" placeholder="Phoenix, Austin, I-10 Dallas to Houston…"></label>
+        <label>What do you need?<textarea name="message" rows="3" placeholder="Charging power, washes per day, staging bays, timing…"></textarea></label>
+        <button class="btn btn--lime btn--block" type="submit">Request capacity <span class="arrow">↗</span></button>
+        <div class="starting__done" id="fleetDone" hidden>
+          <p><b>Thanks. Your request is ready to send.</b> Email the summary to <b>info@onehundredonegroup.com</b> and we will come back with available sites.</p>
+          <pre id="fleetSummary"></pre>
+          <button class="btn btn--lime btn--small" type="button" id="fleetCopy">Copy summary</button>
+          <a class="btn btn--outline-light btn--small" id="fleetMail" href="#">Open in email</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section--line" id="where">
+  <span class="side-label">02 / Where</span>
+  <div class="wrap">
+    <p class="kicker">The sites on the network</p>
+    <div class="two-col">
+      <h2 class="display-md">Our own sites.<br>Partner sites.<br>Same standard.</h2>
+      <p class="standfirst">We run Auto Forecourt sites ourselves and bring partner gas stations, service stops, truck stops and car washes onto the same platform, procedures and safety protocol. Pre-qualified for autonomous arrivals before you book.</p>
+    </div>
+    <div class="sites">
+      <div class="sites__item"><span class="num">For</span><h3>Gas stations</h3><p>Urban and suburban sites close to where robotaxi demand is. Charging, wash and service between rides.</p></div>
+      <div class="sites__item"><span class="num">For</span><h3>Highway service stops</h3><p>Travel plazas on the corridors autonomous cars and trucks run. Fast charging, cleaning and staging at scale.</p></div>
+      <div class="sites__item"><span class="num">For</span><h3>Truck stops</h3><p>Heavy-duty charging, trailer staging and sensor cleaning for autonomous freight running hub to hub.</p></div>
+      <div class="sites__item"><span class="num">For</span><h3>Car washes</h3><p>Standalone washes become fleet cleaning depots: every vehicle, every shift, booked and billed automatically.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="integration">
+  <span class="side-label">03 / Integration</span>
+  <div class="wrap two-col two-col--top">
+    <div>
+      <p class="kicker">How a fleet plugs in</p>
+      <h2 class="display-md">Book, arrive,<br>service, settle.</h2>
+    </div>
+    <div>
+      <ol class="steps-list steps-list--light">
+        <li><span class="num num--ink">01</span><div><h3>Book</h3><p>Reserve bays, charging and services by site and time window through the API or the portal, per vehicle or per fleet.</p></div></li>
+        <li><span class="num num--ink">02</span><div><h3>Arrive</h3><p>Vehicles are identified at the gate, directed to a reserved bay and logged with arrival photos, driverless or with a driver.</p></div></li>
+        <li><span class="num num--ink">03</span><div><h3>Service</h3><p>Charging runs automatically. Wash, sensor clean, consumables and inspections run to your checklist, each task time-stamped and photographed.</p></div></li>
+        <li><span class="num num--ink">04</span><div><h3>Settle</h3><p>Every session, wash, task and staging hour is metered and invoiced per vehicle. One statement per site, per month, in US dollars.</p></div></li>
+      </ol>
+      <a class="link-underline" href="platform.html">The platform in detail <span class="arrow">↗</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div>
+      <span class="brand__name brand__name--light">autoforecourt<span>.</span></span>
+      <p class="small">Part of One Hundred One LLC. Operating in the US.<br><a href="https://auto-forecourt.com">auto-forecourt.com</a> · <a href="mailto:info@onehundredonegroup.com">info@onehundredonegroup.com</a></p>
+    </div>
+    <nav class="footer__links">
+      <a href="operators.html">Site operators</a>
+      <a href="fleets.html">Fleets</a>
+      <a href="platform.html">Platform &amp; branding</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ &amp; glossary</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <p class="small">© <span id="year"></span> Auto Forecourt. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -5,9 +5,14 @@ Static site for the Auto Forecourt program: a turnkey offer that lets gas statio
 ## Files
 
 - Auto Forecourt is part of One Hundred One LLC; the team bios reference Dallas Holdings only as background.
-- `index.html` — single-page site (hero, opportunity, how it works, income layers, platform, commercial model with calculator, roadmap, team, FAQ, contact)
+- `index.html` — home: hero, site types, opportunity, our network and yours, how it works, who it is for, contact
+- `operators.html` — the turnkey program for site operators
+- `fleets.html` — for autonomous and EV fleet operators
+- `platform.html` — platform features and branding / white label options
+- `about.html` — team and roadmap
+- `faq.html` — FAQ and glossary
 - `css/styles.css` — styles
-- `js/main.js` — mobile nav and the illustrative revenue calculator
+- `js/main.js` — mobile nav and the two contact forms
 
 ## Run locally
 
@@ -20,5 +25,4 @@ python3 -m http.server 8000
 ## Notes
 
 - Brand: Auto Forecourt, domain auto-forecourt.com.
-- The calculator numbers are planning illustrations only and are labelled as such on the page.
-- The contact form uses a `mailto:` fallback. Swap the `action` for a form service or backend before launch.
+- The contact forms build a summary to copy or open in email. Swap the `action` for a form service or backend before launch.
