@@ -14,6 +14,21 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // Day / night shift toggle in the diagram
+  var shiftBtns = document.querySelectorAll('.shift-btn');
+  var shiftItems = document.querySelectorAll('#shiftList li');
+  shiftBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var which = btn.getAttribute('data-shift');
+      shiftBtns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      shiftItems.forEach(function (li) { li.hidden = li.getAttribute('data-shift') !== which; });
+    });
+  });
+
   // Illustrative revenue model
   var ids = ['chargers', 'sessions', 'kwh', 'margin', 'washes', 'washPrice', 'tasks', 'taskMargin', 'staged', 'stageFee', 'share'];
   var el = {};
@@ -72,8 +87,11 @@
         (f.name.value.trim() ? f.email : f.name).focus();
         return;
       }
+      var have = Array.prototype.slice.call(form.querySelectorAll('input[name=have]:checked')).map(function (c) { return c.value; });
       var lines = [
         'Site review request',
+        'Country: ' + f.country.value,
+        'Already have: ' + (have.length ? have.join(', ') : '-'),
         'Name: ' + f.name.value.trim(),
         'Email: ' + f.email.value.trim(),
         'Company: ' + (f.company.value.trim() || '-'),
