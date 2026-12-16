@@ -29,9 +29,10 @@
     });
   });
 
-  // Contact form: build a summary the visitor can copy or open in their email client.
-  var form = document.getElementById('contactForm');
-  if (form) {
+  // Forms: build a summary the visitor can copy or open in their email client.
+  function wireForm(opts) {
+    var form = document.getElementById(opts.form);
+    if (!form) return;
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var f = form.elements;
@@ -39,31 +40,57 @@
         (f.name.value.trim() ? f.email : f.name).focus();
         return;
       }
-      var have = Array.prototype.slice.call(form.querySelectorAll('input[name=have]:checked')).map(function (c) { return c.value; });
-      var lines = [
-        'Site review request',
-        'Location: ' + (f.location.value.trim() || '-'),
-        'Already have: ' + (have.length ? have.join(', ') : '-'),
-        'Name: ' + f.name.value.trim(),
-        'Email: ' + f.email.value.trim(),
-        'Company: ' + (f.company.value.trim() || '-'),
-        'Number of sites: ' + (f.sites.value || '-'),
-        'Notes: ' + (f.message.value.trim() || '-')
-      ];
-      var body = lines.join('\n');
-      document.getElementById('contactSummary').textContent = body;
-      document.getElementById('mailLink').href = 'mailto:info@onehundredonegroup.com?subject=' +
-        encodeURIComponent('Site review request - ' + (f.company.value.trim() || f.name.value.trim())) +
+      var body = opts.lines(f).join('\n');
+      document.getElementById(opts.summary).textContent = body;
+      document.getElementById(opts.mail).href = 'mailto:info@onehundredonegroup.com?subject=' +
+        encodeURIComponent(opts.subject + ' - ' + (f.company.value.trim() || f.name.value.trim())) +
         '&body=' + encodeURIComponent(body);
-      document.getElementById('contactDone').hidden = false;
-      document.getElementById('contactDone').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      var done = document.getElementById(opts.done);
+      done.hidden = false;
+      done.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
-    document.getElementById('copySummary').addEventListener('click', function () {
+    document.getElementById(opts.copy).addEventListener('click', function () {
       var btn = this;
-      var text = document.getElementById('contactSummary').textContent;
+      var text = document.getElementById(opts.summary).textContent;
       try {
         navigator.clipboard.writeText(text).then(function () { btn.textContent = 'Copied'; }, function () { btn.textContent = 'Select and copy the text above'; });
       } catch (err) { btn.textContent = 'Select and copy the text above'; }
     });
   }
+
+  wireForm({
+    form: 'contactForm', summary: 'contactSummary', mail: 'mailLink', done: 'contactDone', copy: 'copySummary',
+    subject: 'Site review request',
+    lines: function (f) {
+      var form = document.getElementById('contactForm');
+      var have = Array.prototype.slice.call(form.querySelectorAll('input[name=have]:checked')).map(function (c) { return c.value; });
+      return [
+        'Site review request',
+        'Name: ' + f.name.value.trim(),
+        'Email: ' + f.email.value.trim(),
+        'Company: ' + (f.company.value.trim() || '-'),
+        'Number of sites: ' + (f.sites.value || '-'),
+        'Location: ' + (f.location.value.trim() || '-'),
+        'Already have: ' + (have.length ? have.join(', ') : '-'),
+        'Notes: ' + (f.message.value.trim() || '-')
+      ];
+    }
+  });
+
+  wireForm({
+    form: 'fleetForm', summary: 'fleetSummary', mail: 'fleetMail', done: 'fleetDone', copy: 'fleetCopy',
+    subject: 'Fleet capacity request',
+    lines: function (f) {
+      return [
+        'Fleet capacity request',
+        'Fleet type: ' + f.fleettype.value,
+        'Name: ' + f.name.value.trim(),
+        'Email: ' + f.email.value.trim(),
+        'Company: ' + (f.company.value.trim() || '-'),
+        'Vehicles in fleet: ' + (f.vehicles.value || '-'),
+        'Cities or corridors: ' + (f.location.value.trim() || '-'),
+        'Needs: ' + (f.message.value.trim() || '-')
+      ];
+    }
+  });
 })();

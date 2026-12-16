@@ -214,3 +214,29 @@ mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,
 .footer__inner{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:flex-start}
 .footer .small{color:#a9ab9f;margin-top:.8rem}
 .footer a{color:#f4f3ee}
+
+/* site types */
+.sites{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:3rem}
+.sites__item{padding:1.8rem 1.6rem 1.8rem 0;border-right:1px solid var(--line)}
+.sites__item:not(:first-child){padding-left:1.6rem}
+.sites__item:last-child{border-right:0}
+.sites__item h3{font-size:1.45rem;font-weight:600;letter-spacing:-.03em;margin:.4rem 0 .5rem}
+.sites__item p{color:var(--ink-2);font-size:.95rem;line-height:1.65;margin:0}
+@media (max-width:900px){.sites{grid-template-columns:1fr 1fr}.sites__item{padding:1.4rem 1rem 1.4rem 0}.sites__item:nth-child(2n){border-right:0}.sites__item:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:540px){.sites{grid-template-columns:1fr}.sites__item{border-right:0;border-bottom:1px solid var(--line);padding:1.4rem 0}.sites__item:not(:first-child){padding-left:0;border-top:0}}
+
+/* fleets */
+.fleet-list{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:1rem;border-top:1px solid var(--dark-line)}
+.fleet-list li{padding:1.1rem 0 0 1.3rem;position:relative;color:#c9cabf;line-height:1.7}
+.fleet-list li::before{content:"";position:absolute;left:0;top:1.75rem;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.fleet-list b{color:#f4f3ee}
+.starting--dark{border-color:var(--dark-line);background:var(--dark-2);color:#f4f3ee}
+.starting--dark .kicker{color:#cfd0c6}
+.starting--dark input,.starting--dark select,.starting--dark textarea{border-color:var(--dark-line);background:var(--dark);color:#f4f3ee}
+.starting--dark input:focus,.starting--dark select:focus,.starting--dark textarea:focus{outline-color:var(--lime)}
+.starting--dark .starting__done{background:#2f3129;border-color:var(--dark-line)}
+.starting--dark .starting__done pre{background:var(--dark);border-color:var(--dark-line);color:#c9cabf}
+.btn--lime{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.btn--lime:hover{background:#d6e72c}
+.btn--outline-light{border-color:#f4f3ee;color:#f4f3ee}
+.btn--outline-light:hover{background:#f4f3ee;color:var(--ink)}
