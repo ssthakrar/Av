@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23e4f53a'/%3E%3Cpath d='M10 22 22 10M13 10h9v9' stroke='%23141414' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -133,8 +133,8 @@
     <div class="feature-grid">
       <div><h3>Bays and layout</h3><p>Marked fleet bays sized for the vehicle class, separated from fuel lanes and retail parking, with turning room for driverless maneuvers. Trailer staging at truck sites.</p></div>
       <div><h3>Access control</h3><p>Controlled entry, vehicle identification at the gate, geofenced bay assignment and no public access to fleet bays.</p></div>
-      <div><h3>Lighting and cameras</h3><p>Lit bays and camera coverage of every bay and the approach, with images kept for the audit trail.</p></div>
-      <div><h3>Power and charging</h3><p>Chargers on open protocols, load management, uptime monitored and faults reported to the fleet as they happen.</p></div>
+      <div><h3>Lighting and cameras</h3><p>Lit bays, scan cameras at the entrance and exit, and camera coverage of every bay and the approach, with images kept for the audit trail.</p></div>
+      <div><h3>Power and charging</h3><p>Chargers on open protocols with a robotic charging arm on fleet bays, load management, uptime monitored and faults reported to the fleet as they happen.</p></div>
       <div><h3>Trained team</h3><p>Site staff trained on the autonomous arrival protocol, the checklist and escalation, with overnight cover where contracted.</p></div>
       <div><h3>Service levels</h3><p>Agreed response times, task completion windows and charger uptime, measured by the platform and reported per site every month.</p></div>
     </div>
@@ -152,7 +152,7 @@
       </div>
       <ul class="diagram__list diagram__list--plain">
         <li><b>Arrival protocol.</b> Who may approach the vehicle, when and how, written down and trained. Where a fleet has its own procedures, the site team is trained on those too.</li>
-        <li><b>Vehicle security.</b> Controlled access, camera coverage and vehicles never left in public parking. Any approach to a fleet bay is on camera.</li>
+        <li><b>Vehicle security.</b> Controlled access, a scan on entry and exit, camera coverage and vehicles never left in public parking. Any approach to a fleet bay is on camera.</li>
         <li><b>Incident protocol.</b> Damage, a fault or a safety event is logged with photos and time, the fleet's operations center is notified immediately, and the site team follows the fleet's instructions.</li>
         <li><b>Liability and insurance.</b> A framework agreed per contract covering vehicles on site, work carried out and equipment, written into every site agreement.</li>
         <li><b>Data.</b> Visit records, photos, AI checks and telemetry belong to the fleet. Sites see what the contract allows and nothing more.</li>
@@ -222,17 +222,18 @@
   <div class="wrap">
     <p class="kicker">What runs behind every visit</p>
     <div class="two-col">
-      <h2 class="display-md">Every vehicle<br>photographed, checked<br>and accounted for.</h2>
+      <h2 class="display-md">Every vehicle<br>scanned, plugged in<br>and accounted for.</h2>
       <p class="standfirst">The same technology runs on our own sites and on partner sites, so a fleet gets one record per vehicle per visit, whichever site it used.</p>
     </div>
     <div class="feature-grid">
-      <div><h3>Photo capture &amp; AI condition check</h3><p>Staff and bay cameras photograph each vehicle on arrival and departure. AI compares the images against the vehicle's record, flags new damage, dirty or obstructed sensors, interior issues and missing items, and attaches the result to the visit before anyone signs off.</p></div>
+      <div><h3>Entry and exit scan &amp; AI condition check</h3><p>Cameras at the site entrance and exit scan every vehicle as it drives in and out. AI compares the images against the vehicle's record, flags new damage, scuffs, dirty or obstructed sensors and interior issues, and attaches the result to the visit before anyone signs off. Bay cameras and staff photos complete the record.</p></div>
+      <div><h3>Robotic charging arm &amp; telemetry</h3><p>A robotic arm at each fleet bay opens the charge port, plugs in and unplugs when the session ends, so a driverless vehicle charges with no one at the bay. Staff can still plug in by hand. Session start, energy delivered, state of charge and faults stream to the fleet in real time.</p></div>
       <div><h3>Sensor clean verification</h3><p>Camera, lidar and radar cleaning is a photographed task with before and after images, so the fleet knows the vehicle left with clear sensors, not just a ticked box.</p></div>
       <div><h3>Vehicle identification &amp; access</h3><p>Plate and vehicle ID read at the gate, matched to the booking, bay assigned, gate opened. No code to enter and no phone call to the site.</p></div>
-      <div><h3>Charging telemetry</h3><p>Session start, energy delivered, state of charge and charger faults streamed to the fleet in real time and stored per vehicle.</p></div>
       <div><h3>Fleet API &amp; webhooks</h3><p>Book, amend and cancel through the API. Events such as arrived, charging, washed, checked and departed are pushed to your systems as they happen.</p></div>
       <div><h3>Audit trail &amp; statements</h3><p>Every task, photo, AI flag and session is time-stamped against a vehicle and a person, then rolled into one statement per site, per month, with the evidence behind each line.</p></div>
     </div>
+    <p class="body note-line"><b>In development:</b> a fully robotic interior clean. Today the interior reset is done by trained site staff and photographed. The robotic version takes the last manual task on the checklist off the site team, so a visit can run end to end without a person.</p>
   </div>
 </section>
 
@@ -257,6 +258,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>

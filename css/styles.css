@@ -387,3 +387,6 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 /* phone tagline strip */
 .nav__strip{display:none;margin:0;color:var(--ink-2);text-align:center;font-size:.72rem;letter-spacing:.02em;padding:.4rem 1rem .5rem;border-top:1px solid var(--line)}
 @media (max-width:640px){.nav__strip{display:block}}
+
+/* stack note */
+.note-line{margin-top:1.6rem;max-width:48rem}
